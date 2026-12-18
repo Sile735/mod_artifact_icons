@@ -1,4 +1,4 @@
-// Every icon that has a starry version in gfx/ui/items/artifact/
+// Every icon that has an artifact version, in gfx/ui/items/artifact/ (blue) and artifact_red/ (red)
 ::ArtifactIcons.Icons = {
 	["armor/icon_body_armor_101.png"] = true,
 	["armor/icon_body_armor_42.png"] = true,
