@@ -1,20 +1,22 @@
 // Artifact Icons - preload / registration
 // An add-on for Camps and Artifacts. Its artifacts use the game's famed item icons, so they look like famed items. This
-// mod gives every artifact weapon, shield, armor and helmet its own icon: the same art, with a dark blue glow instead of
-// the red famed one, or (mod setting) the red glow with faint rays of light. It only changes which picture is shown:
-// nothing is saved with an item, so it can be added or removed any time.
+// mod gives every artifact weapon, shield, armor and helmet its own icon: the same art, with a regal purple glow (the
+// colour of the Alp necklace) instead of the red famed one, or (mod setting) a dark blue glow, or the red glow with faint
+// rays of light. It only changes which picture is shown: nothing is saved with an item, so it can be added or removed
+// any time.
 
 ::ArtifactIcons <- {
 	ID = "mod_artifact_icons",
 	Name = "Artifact Icons",
-	Version = "0.2.0",
+	Version = "0.3.0",
 
 	// Where each look's icons are: in gfx/ui/items/<folder>, under the same path as the original icon
 	Looks = {
+		["Purple glow"] = "artifact_purple/",
 		["Blue glow"] = "artifact/",
 		["Red rays"] = "artifact_red/"
 	},
-	DefaultLook = "Blue glow",
+	DefaultLook = "Purple glow",
 	Icons = {},				// the icons that have an artifact version (artifact_icons/icons.nut)
 
 	Bases = [				// what every artifact of Camps and Artifacts is built on
@@ -46,8 +48,8 @@
 
 ::ArtifactIcons.HooksMod.queue([">mod_msu", ">mod_camps_and_artifacts"], function() {
 	::ArtifactIcons.Mod <- ::MSU.Class.Mod(::ArtifactIcons.ID, ::ArtifactIcons.Version, ::ArtifactIcons.Name);
-	::ArtifactIcons.Mod.ModSettings.addPage("General").addEnumSetting("Look", ::ArtifactIcons.DefaultLook, ["Blue glow", "Red rays"], "Artifact look",
-		"How artifacts stand out from famed items.\n\nBlue glow: a dark blue glow instead of the red one.\n\nRed rays: the red glow of famed items, with faint rays of light behind the item.");
+	::ArtifactIcons.Mod.ModSettings.addPage("General").addEnumSetting("Look", ::ArtifactIcons.DefaultLook, ["Purple glow", "Blue glow", "Red rays"], "Artifact look",
+		"How artifacts stand out from famed items.\n\nPurple glow: a regal purple glow, the colour of the Alp necklace, instead of the red one.\n\nBlue glow: a dark blue glow instead of the red one.\n\nRed rays: the red glow of famed items, with faint rays of light behind the item.");
 
 	foreach (script in ::ArtifactIcons.Bases)
 	{
