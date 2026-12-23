@@ -4,7 +4,7 @@ A small add-on for **Camps and Artifacts** (Battle Brothers). Its artifacts use 
 cannot tell them apart at a glance. This mod gives every artifact weapon, shield, armor and helmet its own icon, with the
 same art. Pick the look in the mod settings:
 
-- **Purple glow** (default): a regal purple glow, the colour of the Alp necklace, instead of the red one of famed items
+- **Purple glow** (default): a regal purple glow with a few sparkling stars, like the Alp necklace, instead of the red one of famed items
 - **Blue glow**: a dark blue glow
 - **Red rays**: the red glow of famed items, with faint rays of light behind the item
 
@@ -23,6 +23,10 @@ same art. Pick the look in the mod settings:
 Put the zip (unextracted) into the game's `data` folder.
 
 ## Changelog
+
+**0.3.1**
+- Purple glow: a warmer purple, as strong as the famed glow, with a few small sparkling stars around the item, like the Alp
+  necklace
 
 **0.3.0**
 - New look, now the default: a regal purple glow, the colour of the Alp necklace. The blue glow and the red rays stay

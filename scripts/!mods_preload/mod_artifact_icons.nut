@@ -8,7 +8,7 @@
 ::ArtifactIcons <- {
 	ID = "mod_artifact_icons",
 	Name = "Artifact Icons",
-	Version = "0.3.0",
+	Version = "0.3.1",
 
 	// Where each look's icons are: in gfx/ui/items/<folder>, under the same path as the original icon
 	Looks = {
@@ -49,7 +49,7 @@
 ::ArtifactIcons.HooksMod.queue([">mod_msu", ">mod_camps_and_artifacts"], function() {
 	::ArtifactIcons.Mod <- ::MSU.Class.Mod(::ArtifactIcons.ID, ::ArtifactIcons.Version, ::ArtifactIcons.Name);
 	::ArtifactIcons.Mod.ModSettings.addPage("General").addEnumSetting("Look", ::ArtifactIcons.DefaultLook, ["Purple glow", "Blue glow", "Red rays"], "Artifact look",
-		"How artifacts stand out from famed items.\n\nPurple glow: a regal purple glow, the colour of the Alp necklace, instead of the red one.\n\nBlue glow: a dark blue glow instead of the red one.\n\nRed rays: the red glow of famed items, with faint rays of light behind the item.");
+		"How artifacts stand out from famed items.\n\nPurple glow: a regal purple glow with a few sparkling stars, like the Alp necklace, instead of the red one.\n\nBlue glow: a dark blue glow instead of the red one.\n\nRed rays: the red glow of famed items, with faint rays of light behind the item.");
 
 	foreach (script in ::ArtifactIcons.Bases)
 	{
